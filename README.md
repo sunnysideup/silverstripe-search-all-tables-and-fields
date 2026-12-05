@@ -8,13 +8,25 @@
 [![Monthly Downloads](https://poser.pugx.org/sunnysideup/search_all_tables_and_fields/d/monthly)](https://packagist.org/packages/sunnysideup/search_all_tables_and_fields)
 
 
-## Documentation
+## TL;DR
 
+### how to use:
 
+To use this module, install it and run the following from the command line: 
+```shell
+    # search
+    vendor/bin/sake dev/tasks/search-all-tables-and-fields s=foo 
 
- * [Developer Docs](docs/en/INDEX.md)
- * [User Guide](docs/en/userguide.md)
- * [API Docs](http://docs.ssmods.com/sunnysideup/search_all_tables_and_fields/classes.xhtml)
+    # replace
+    vendor/bin/sake dev/tasks/search-all-tables-and-fields s=foo r=bar c=0 f=0
+```
+- s = search term
+  
+- r = replace terms (optional)
+  
+- c = is case sensitive? (optional)
+  
+- f = is full cell value match (as opposed to partial match) (optional)
 
 
 ## Requirements
